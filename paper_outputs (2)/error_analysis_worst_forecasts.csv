@@ -1,0 +1,11 @@
+target_time,fold,obs,forecast,error,pm25_now,pm25_roll_mean_24,wind_speed_10m,boundary_layer_height,relative_humidity_2m,precipitation,crop_burn_window,diwali_window,public_holiday,auto pattern
+2025-01-03 12:00:00+05:00,5,961.0,253.8,-707.2,207.0,285.3,2.6,285.0,75,0.0,0,0,0,missed a sudden rise (under-forecast)
+2024-11-14 14:00:00+05:00,5,939.0,255.5,-683.5,293.0,296.4,3.6,1200.0,56,0.0,1,0,0,missed a sudden rise (under-forecast)
+2023-03-29 05:00:00+05:00,2,796.0,116.8,-679.2,203.0,71.0,6.6,30.0,85,0.0,0,0,0,missed a sudden rise (under-forecast)
+2024-11-11 20:00:00+05:00,5,880.0,262.4,-617.6,406.0,400.9,7.0,30.0,85,0.0,1,0,0,missed a sudden rise (under-forecast)
+2024-11-06 08:00:00+05:00,5,830.0,243.3,-586.7,392.0,268.2,10.0,95.0,82,0.0,1,0,0,missed a sudden rise (under-forecast)
+2024-11-03 08:00:00+05:00,5,770.0,246.0,-524.0,113.1,248.7,1.4,15.0,81,0.0,1,1,0,missed a sudden rise (under-forecast)
+2025-01-19 09:00:00+05:00,5,768.0,257.2,-510.8,433.0,273.8,3.1,65.0,90,0.0,0,0,0,missed a sudden rise (under-forecast)
+2023-06-08 06:00:00+05:00,3,579.0,71.4,-507.6,71.0,44.0,5.2,50.0,75,0.0,0,0,0,missed a sudden rise (under-forecast)
+2025-01-10 00:00:00+05:00,5,740.0,240.7,-499.3,171.0,184.3,2.2,15.0,95,0.0,0,0,0,missed a sudden rise (under-forecast)
+2023-05-13 00:00:00+05:00,3,601.0,119.9,-481.1,328.0,134.5,9.7,30.0,45,0.0,0,0,0,missed a sudden rise (under-forecast)

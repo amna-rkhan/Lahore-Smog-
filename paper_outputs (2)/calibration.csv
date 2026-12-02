@@ -1,0 +1,2 @@
+sensor_id,intercept,slope,n_overlap_hours,hours_filled,corr_on_overlap
+7466365,19.13,1.2139,7555,7400,0.834

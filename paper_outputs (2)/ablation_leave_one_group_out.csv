@@ -1,0 +1,19 @@
+horizon,config,MAE mean,MAE std,cost vs full (%),folds worse than full
+1,Full model,21.14,8.66,0.0,0/6
+1,"minus Calendar: cyclic hour, weekday, month, weekend",21.48,8.93,1.6,6/6
+1,minus Current PM2.5 value,22.47,10.03,6.3,6/6
+1,minus PM2.5 differences + missing count,21.47,8.44,1.5,5/6
+1,minus PM2.5 lags,21.37,8.83,1.1,6/6
+1,minus PM2.5 rolling statistics,21.54,9.12,1.9,5/6
+1,minus Season and event flags,21.29,8.75,0.7,5/6
+1,minus Weather: lagged / rolling / derived,21.05,8.43,-0.5,4/6
+1,minus Weather: raw variables,20.37,6.77,-3.7,5/6
+24,Full model,43.14,15.95,0.0,0/6
+24,"minus Calendar: cyclic hour, weekday, month, weekend",43.26,15.58,0.3,5/6
+24,minus Current PM2.5 value,42.94,15.24,-0.5,3/6
+24,minus PM2.5 differences + missing count,42.95,15.26,-0.4,3/6
+24,minus PM2.5 lags,43.48,16.52,0.8,3/6
+24,minus PM2.5 rolling statistics,45.43,17.57,5.3,4/6
+24,minus Season and event flags,42.8,16.05,-0.8,3/6
+24,minus Weather: lagged / rolling / derived,42.68,15.21,-1.1,3/6
+24,minus Weather: raw variables,43.53,15.85,0.9,6/6

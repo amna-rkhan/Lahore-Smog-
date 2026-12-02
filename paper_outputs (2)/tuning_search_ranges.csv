@@ -1,0 +1,5 @@
+model,search ranges,candidates
+Ridge,"{'alpha': [0.1, 1, 10, 100, 1000]}",5
+Random Forest,"{'max_depth': [8, 12, 20], 'min_samples_leaf': [4, 16]}",6
+LightGBM,"{'max_depth': [4, 6, 8], 'learning_rate': [0.03, 0.1]}",6
+GRU,"{'hidden': [32, 64], 'lr': [0.001, 0.003]}",4

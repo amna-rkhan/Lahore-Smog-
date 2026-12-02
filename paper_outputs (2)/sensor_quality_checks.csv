@@ -1,0 +1,7 @@
+,count
+raw readings returned,33248
+negative values (set to missing),0
+values above 1000 µg/m3 (set to missing),0
+hours inside runs of 6+ identical values,157
+hour-to-hour jumps above 300 µg/m3,47
+valid hours,24691

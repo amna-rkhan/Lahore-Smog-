@@ -1,0 +1,13 @@
+status,reason,count
+DROPPED,no readings recorded in OpenAQ (empty or test sensor),21
+DROPPED,record starts too late to help training,87
+DROPPED,sensor list could not be read (OpenAQ API error): 500 Server Error: Internal Server Error for url: https://api.openaq.org/v3/locations/6318813/sensors,1
+DROPPED,sensor list could not be read (OpenAQ API error): 500 Server Error: Internal Server Error for url: https://api.openaq.org/v3/locations/6318816/sensors,1
+DROPPED,sensor list could not be read (OpenAQ API error): 500 Server Error: Internal Server Error for url: https://api.openaq.org/v3/locations/6318817/sensors,1
+DROPPED,sensor list could not be read (OpenAQ API error): 500 Server Error: Internal Server Error for url: https://api.openaq.org/v3/locations/6318826/sensors,1
+DROPPED,sensor list could not be read (OpenAQ API error): 500 Server Error: Internal Server Error for url: https://api.openaq.org/v3/locations/6318842/sensors,1
+DROPPED,sensor list could not be read (OpenAQ API error): 500 Server Error: Internal Server Error for url: https://api.openaq.org/v3/locations/6346781/sensors,1
+DROPPED,sensor list could not be read (OpenAQ API error): 500 Server Error: Internal Server Error for url: https://api.openaq.org/v3/locations/6346783/sensors,1
+DROPPED,sensor list could not be read (OpenAQ API error): 500 Server Error: Internal Server Error for url: https://api.openaq.org/v3/locations/6346785/sensors,1
+KEPT,fills primary gaps after linear bias calibration (Section 7),1
+KEPT,"reference monitor, longest record: 68% of hours valid inside its active period (2021-01-01 to 2025-02-18), 56% of all study hours",1

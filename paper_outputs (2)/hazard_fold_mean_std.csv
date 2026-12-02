@@ -1,0 +1,5 @@
+,precision,precision,recall,recall,F1,F1,PR-AUC,PR-AUC,ROC-AUC,ROC-AUC
+,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,
+LightGBM,0.808,0.18,0.687,0.28,0.701,0.217,0.87,0.124,0.966,0.035
+Persistence (last 24 h mean),0.802,0.183,0.747,0.159,0.769,0.157,0.84,0.147,0.959,0.043

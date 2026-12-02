@@ -1,0 +1,22 @@
+requirement,file,status
+"Baseline + 4 models, mean +/- std (table)",mae_mean_std_all_folds.csv,PASS
+Per-fold scores (for the box plot),mae_per_fold.csv,PASS
+Box plot of fold scores (figure),fig_boxplot_fold_mae.png,PASS
+Lead-versus-std comparison rule (table),model_comparison_lead_rule.csv,PASS
+Tuning ranges (table),tuning_search_ranges.csv,PASS
+Tuning chosen values (table),tuning_chosen_values.csv,PASS
+Hazard-model tuning (table),hazard_model_tuning.csv,PASS
+Ablation by feature group (table),ablation_leave_one_group_out.csv,PASS
+Ablation of preprocessing / calibration (table),ablation_preprocessing_and_calibration.csv,PASS
+"Error analysis, worst forecasts (table)",error_analysis_worst_forecasts.csv,PASS
+Hazard metrics: precision/recall/PR-AUC (table),hazard_ranking_quality.csv,PASS
+"Hazard per fold, mean +/- std (table)",hazard_per_fold.csv,PASS
+Station keep/drop log (table),station_keep_drop_log.csv,PASS
+Hardware and software versions (table),environment.csv,PASS
+Pipeline diagram (figure),fig_pipeline_diagram.png,PASS
+Confusion matrix (figure),fig_hazard_confusion.png,PASS
+ROC / PR curves (figure),fig_hazard_roc_pr.png,PASS
+Learning curve (figure),fig_learning_curve.png,PASS
+Feature importance (figure),fig_feature_importance.png,PASS
+Error vs horizon (figure),fig_error_vs_horizon.png,PASS
+Ablation (figure),fig_ablation_leave_one_out.png,PASS

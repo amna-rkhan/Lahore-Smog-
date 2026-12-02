@@ -1,0 +1,3 @@
+,MAE,RMSE,MAPE %,Correlation,R2,n days
+Persistence (last 24 h mean),31.26,49.36,29.22,0.88,0.75,952.0
+LightGBM,28.32,42.35,26.71,0.9,0.82,952.0

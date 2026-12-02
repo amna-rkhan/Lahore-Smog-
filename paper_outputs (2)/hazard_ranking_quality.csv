@@ -1,0 +1,5 @@
+Threshold,Model,Base rate,PR-AUC,ROC-AUC
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",Persistence (last 24 h mean),0.127,0.758,0.962
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",LightGBM,0.127,0.805,0.969
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",Persistence (last 24 h mean),0.169,0.861,0.975
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",LightGBM,0.169,0.899,0.979

@@ -1,0 +1,48 @@
+,,mean,std
+,,mae,mae
+horizon,model,,
+1,Ensemble (equal weights),19.56,6.33
+1,Ensemble (validation-weighted),19.57,6.35
+1,GRU,21.0,5.59
+1,LightGBM,21.09,8.32
+1,LightGBM (tuned),20.65,7.85
+1,Linear (Ridge),20.79,6.21
+1,Persistence,20.78,6.66
+1,Random Forest,20.23,6.52
+1,Random Forest (tuned),19.9,6.57
+1,Ridge (tuned),20.77,6.19
+1,Same-hour-yesterday,47.91,17.66
+6,Ensemble (equal weights),39.23,14.62
+6,Ensemble (validation-weighted),39.24,14.69
+6,GRU,41.61,14.11
+6,LightGBM,43.47,19.66
+6,LightGBM (tuned),42.56,18.74
+6,Linear (Ridge),42.27,12.6
+6,Persistence,55.89,20.07
+6,Random Forest,41.21,14.79
+6,Random Forest (tuned),40.11,14.73
+6,Ridge (tuned),42.14,12.4
+6,Same-hour-yesterday,47.88,17.6
+24,Ensemble (equal weights),40.67,14.05
+24,Ensemble (validation-weighted),40.68,14.08
+24,GRU,42.0,12.81
+24,GRU (tuned),42.5,13.77
+24,LightGBM,43.14,15.95
+24,LightGBM (tuned),42.24,15.15
+24,Linear (Ridge),43.62,12.83
+24,Persistence,47.79,17.41
+24,Random Forest,42.61,16.12
+24,Random Forest (tuned),42.2,16.14
+24,Ridge (tuned),43.49,13.2
+24,Same-hour-yesterday,47.79,17.41
+48,Ensemble (equal weights),45.71,16.37
+48,Ensemble (validation-weighted),45.71,16.39
+48,GRU,46.1,15.12
+48,LightGBM,48.12,17.86
+48,LightGBM (tuned),47.33,18.25
+48,Linear (Ridge),48.26,14.43
+48,Persistence,52.68,18.49
+48,Random Forest,49.22,19.08
+48,Random Forest (tuned),48.63,19.12
+48,Ridge (tuned),47.32,15.11
+48,Same-hour-yesterday,52.68,18.49

@@ -1,0 +1,9 @@
+horizon,config,mean,std,vs full (%)
+1,Calendar only (reference),62.73,21.74,159.0
+1,PM2.5 + weather (+calendar),24.22,9.33,0.0
+1,Past PM2.5 only (+calendar),22.72,6.97,-6.2
+1,Weather only (+calendar),60.9,26.08,151.4
+24,Calendar only (reference),62.77,21.69,26.7
+24,PM2.5 + weather (+calendar),49.55,16.11,0.0
+24,Past PM2.5 only (+calendar),50.18,14.53,1.3
+24,Weather only (+calendar),60.17,22.38,21.4

@@ -1,0 +1,11 @@
+flag,value,MAE (µg/m³),hours
+diwali_window,0,42.7,23585
+diwali_window,1,63.8,501
+crop_burn_window,0,38.8,20945
+crop_burn_window,1,72.3,3141
+public_holiday,0,42.9,23699
+public_holiday,1,55.8,387
+is_weekend,0,43.5,17221
+is_weekend,1,42.2,6865
+is_smog_season,0,30.7,18080
+is_smog_season,1,80.5,6006

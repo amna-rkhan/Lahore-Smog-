@@ -1,0 +1,25 @@
+Threshold,Alert level,Model,Precision,Recall,F1,TP,FP,FN
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",1.0 x threshold,Persistence (last 24 h mean),0.694,0.711,0.702,86,38,35
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",1.0 x threshold,LightGBM,0.713,0.76,0.736,92,37,29
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",1.0 x threshold,LightGBM (tuned),0.703,0.744,0.723,90,38,31
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",0.9 x threshold,Persistence (last 24 h mean),0.573,0.81,0.671,98,73,23
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",0.9 x threshold,LightGBM,0.619,0.901,0.734,109,67,12
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",0.9 x threshold,LightGBM (tuned),0.63,0.901,0.741,109,64,12
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",0.8 x threshold,Persistence (last 24 h mean),0.543,0.934,0.687,113,95,8
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",0.8 x threshold,LightGBM,0.542,0.967,0.694,117,99,4
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",0.8 x threshold,LightGBM (tuned),0.542,0.959,0.693,116,98,5
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",0.7 x threshold,Persistence (last 24 h mean),0.504,0.975,0.665,118,116,3
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",0.7 x threshold,LightGBM,0.488,0.975,0.65,118,124,3
+"AQI>300, pre-2024 breakpoint (250.5 µg/m³)",0.7 x threshold,LightGBM (tuned),0.484,0.975,0.647,118,126,3
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",1.0 x threshold,Persistence (last 24 h mean),0.766,0.814,0.789,131,40,30
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",1.0 x threshold,LightGBM,0.789,0.857,0.821,138,37,23
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",1.0 x threshold,LightGBM (tuned),0.798,0.857,0.826,138,35,23
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",0.9 x threshold,Persistence (last 24 h mean),0.727,0.925,0.814,149,56,12
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",0.9 x threshold,LightGBM,0.709,0.938,0.807,151,62,10
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",0.9 x threshold,LightGBM (tuned),0.718,0.932,0.811,150,59,11
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",0.8 x threshold,Persistence (last 24 h mean),0.668,0.963,0.789,155,77,6
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",0.8 x threshold,LightGBM,0.668,0.975,0.793,157,78,4
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",0.8 x threshold,LightGBM (tuned),0.664,0.969,0.788,156,79,5
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",0.7 x threshold,Persistence (last 24 h mean),0.595,0.975,0.739,157,107,4
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",0.7 x threshold,LightGBM,0.582,0.988,0.733,159,114,2
+"AQI>300, 2024 revised breakpoint (225.5 µg/m³)",0.7 x threshold,LightGBM (tuned),0.582,0.988,0.733,159,114,2

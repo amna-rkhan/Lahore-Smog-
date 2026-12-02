@@ -1,0 +1,22 @@
+horizon,best (lowest mean MAE),compared with,mean lead (ug/m3),larger fold std,best wins in folds,clear lead (lead > std of fold scores),paired std of fold differences,clear lead (lead > paired std)
+1,Ensemble (equal weights),Ensemble (validation-weighted),0.01,6.35,4/6,False,0.02,False
+1,Ensemble (equal weights),GRU,1.44,6.33,6/6,False,1.37,True
+1,Ensemble (equal weights),LightGBM,1.53,8.32,6/6,False,2.19,False
+1,Ensemble (equal weights),LightGBM (tuned),1.1,7.85,6/6,False,1.76,False
+1,Ensemble (equal weights),Linear (Ridge),1.24,6.33,6/6,False,0.39,True
+1,Ensemble (equal weights),Persistence,1.23,6.66,6/6,False,0.96,True
+1,Ensemble (equal weights),Random Forest,0.67,6.52,6/6,False,0.32,True
+1,Ensemble (equal weights),Random Forest (tuned),0.34,6.57,5/6,False,0.3,True
+1,Ensemble (equal weights),Ridge (tuned),1.21,6.33,6/6,False,0.35,True
+1,Ensemble (equal weights),Same-hour-yesterday,28.36,17.66,6/6,True,11.43,True
+24,Ensemble (equal weights),Ensemble (validation-weighted),0.01,14.08,3/6,False,0.04,False
+24,Ensemble (equal weights),GRU,1.33,14.05,5/6,False,1.98,False
+24,Ensemble (equal weights),GRU (tuned),1.83,14.05,5/6,False,1.74,True
+24,Ensemble (equal weights),LightGBM,2.47,15.95,6/6,False,2.84,False
+24,Ensemble (equal weights),LightGBM (tuned),1.57,15.15,5/6,False,1.4,True
+24,Ensemble (equal weights),Linear (Ridge),2.95,14.05,6/6,False,1.56,True
+24,Ensemble (equal weights),Persistence,7.12,17.41,6/6,False,3.47,True
+24,Ensemble (equal weights),Random Forest,1.94,16.12,5/6,False,2.31,False
+24,Ensemble (equal weights),Random Forest (tuned),1.53,16.14,4/6,False,2.32,False
+24,Ensemble (equal weights),Ridge (tuned),2.82,14.05,6/6,False,1.43,True
+24,Ensemble (equal weights),Same-hour-yesterday,7.12,17.41,6/6,False,3.47,True

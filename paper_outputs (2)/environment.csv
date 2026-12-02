@@ -1,0 +1,12 @@
+item,version
+Python,3.13.18
+Platform,Linux-6.6.159+-x86_64-with-glibc2.39
+CPU cores,2
+numpy,2.4.6
+pandas,2.2.3
+sklearn,1.6.1
+lightgbm,4.6.0
+torch,2.14.1+cpu
+matplotlib,3.10.0
+seaborn,0.13.2
+GPU,none (CPU)
