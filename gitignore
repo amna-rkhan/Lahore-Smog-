@@ -1,0 +1,24 @@
+# secrets: never commit an API key
+*.key
+.env
+secrets*
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# LaTeX build files (the paper lives on Overleaf)
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Large or temporary files
+*.zip

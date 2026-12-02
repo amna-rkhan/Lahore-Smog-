@@ -1,0 +1,14 @@
+# Python packages for the Lahore PM2.5 forecasting notebook.
+# Versions below are the ones recorded in paper_outputs/environment.csv for the final run.
+# If a pinned version cannot be installed on your machine, remove the pin for that package.
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+lightgbm==4.6.0
+matplotlib==3.10.0
+seaborn==0.13.2
+requests
+# PyTorch is only needed for the GRU model. The final run used a CPU build (torch 2.14.1+cpu).
+# Install with: pip install torch   (or set RUN_GRU = False in the notebook to skip the GRU)
+torch
+jupyter
