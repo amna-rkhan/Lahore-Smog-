@@ -2,7 +2,6 @@
 
 Machine Learning term project, Kinnaird College for Women, Fall 2026 (Topic 8).
 
--
 - **Members:** Amna Rehman, Afsheen Irshad, Mishaal Hassan
 - **Instructor:** Dr. Sidra Zafar
 - **Paper (Overleaf):**(https://www.overleaf.com/project/6b0fd59909631f83a47544e9/share#a0a0cdfd656fc6e172a854aae806cffc21a8c1210eb2d790)
@@ -105,8 +104,8 @@ One main monitoring site, about 27% of hours missing, a lower-reading second sen
 
 | Member | Contribution (CRediT roles) |
 |---|---|
-| Amna Rehman | <FILL IN> |
-| Afsheen Irshad | <FILL IN> |
-| Mishaal Hassan | <FILL IN> |
+| Amna Rehman | model train  |
+| Afsheen Irshad | find dataset |
+| Mishaal Hassan | report  |
 
 
